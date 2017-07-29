@@ -30,12 +30,12 @@ maintaining the data and manipulating it easily without physical documents. Flex
 friendly UI should be designed which helps and assists the user with all information.
 ## MODULE DESCRIPTION :
 ### 1. Customer Management
-+ ** Adding a Customer :**
++ **Adding a Customer :**
 Once a customer is on boarded, all his details such as Name, Phone
 Number, Email id, Address has to be stored.
-+ ** Updating a Customer :**
++ **Updating a Customer :**
 All details of the customer can be updated.
-+ ** Deleting a Customer :**
++ **Deleting a Customer :**
  Deleting a customer means that making his status as Inactive.
 **UI:**
 +  A form to get the details for the first time.
@@ -51,16 +51,16 @@ inactive. (Status has to be updated as inactive in db)
 card.
 +  No UI for other parts, entries should be made in db directly.
 ### 3. Subscription Details
-+ ** Adding a subscription**
++ **Adding a subscription**
 Every customer and plans are added. Smart card allocated for that
 customer is mapped. A customer can also take one channel extra individually
 other than taking as a package so the name of addon channels also has to be
 added. Monthly amount that has to be paid by the customer is entered.
 Amount is just entered. No need for calculation.
-+ ** Updating a subscription**
++ **Updating a subscription**
 Plans can be changed. More individual channels can be added.
 Accordingly payment amount must be updated.
-+ ** Deleting a Subscription**
++ **Deleting a Subscription**
 Subscription entry must be deleted and customer has to marked
 inactive in customer table. Correspondingly the smart card must also be
 marked inactive.
