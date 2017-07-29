@@ -30,49 +30,49 @@ maintaining the data and manipulating it easily without physical documents. Flex
 friendly UI should be designed which helps and assists the user with all information.
 ## MODULE DESCRIPTION :
 ### 1. Customer Management
-** Adding a Customer :**
++** Adding a Customer :**
 Once a customer is on boarded, all his details such as Name, Phone
 Number, Email id, Address has to be stored.
-** Updating a Customer :**
++** Updating a Customer :**
 All details of the customer can be updated.
-** Deleting a Customer :**
++** Deleting a Customer :**
  Deleting a customer means that making his status as Inactive.
 **UI:**
- A form to get the details for the first time.
- UI to Update and Delete the customer.
++ A form to get the details for the first time.
++ UI to Update and Delete the customer.
 ### 2. Smart Card and Plan Details
- List of smart card numbers and channel plans and packages have to be
++ List of smart card numbers and channel plans and packages have to be
 loaded into the database.
- Cards that are not currently associated with any customers have to made
++ Cards that are not currently associated with any customers have to made
 inactive. (Status has to be updated as inactive in db)
- Every package has base rate and 14.5% of VAT associated with it.
++ Every package has base rate and 14.5% of VAT associated with it.
 **UI :**
- Given a card number status can be changed to active/inactive for the smart
++ Given a card number status can be changed to active/inactive for the smart
 card.
- No UI for other parts, entries should be made in db directly.
++ No UI for other parts, entries should be made in db directly.
 ### 3. Subscription Details
-** Adding a subscription**
++** Adding a subscription**
 Every customer and plans are added. Smart card allocated for that
 customer is mapped. A customer can also take one channel extra individually
 other than taking as a package so the name of addon channels also has to be
 added. Monthly amount that has to be paid by the customer is entered.
 Amount is just entered. No need for calculation.
-** Updating a subscription**
++** Updating a subscription**
 Plans can be changed. More individual channels can be added.
 Accordingly payment amount must be updated.
-** Deleting a Subscription**
++** Deleting a Subscription**
 Subscription entry must be deleted and customer has to marked
 inactive in customer table. Correspondingly the smart card must also be
 marked inactive.
 **UI :**
- Customer ID should be entered. After that details of that customer has to be
++ Customer ID should be entered. After that details of that customer has to be
 fetched. Then smart card number is entered which is mapped with the smart
 card number.
- Base package names should be chosen from drop down list box.
- Addon channels and packages can be just a text box.
- Amount to be paid by the customer is also a text box.
- Add button should insert all these values in a db.
- Update and delete should also be implemented in a similar manner.
++ Base package names should be chosen from drop down list box.
++ Addon channels and packages can be just a text box.
++ Amount to be paid by the customer is also a text box.
++ Add button should insert all these values in a db.
++ Update and delete should also be implemented in a similar manner.
 ### 4. Payment Details
 All customers who have paid that day, their status has to be made “paid”
 from “unpaid”. This happens every month.
@@ -87,21 +87,21 @@ name, bill number, date of bill, date of payment and the customer’s details. T
 to be made available in pdf format so that it can be mailed to the customer lately.
 (Mailing is done manually. Its not automated in the system)
 ### 6. Search :
- Searching by smart card number should return the status of the card, the
++ Searching by smart card number should return the status of the card, the
 customer ID and name of the customer who has the card.
- Alternately , searching by customer ID should return the status of the
++ Alternately , searching by customer ID should return the status of the
 customer and the card, the card number, the plan he has opted for and also
 his phone number and email id. If the customer has more than one set top
 box, then the details of both cards must be displayed.
- At any point of time, the operator should be able to view the customers who
++ At any point of time, the operator should be able to view the customers who
 have paid and not paid for any month.
- Search by date should give the list of customers who has made payment on
++ Search by date should give the list of customers who has made payment on
 that date.
 ### HOME PAGE : 
 Home page should display
- Company name and address in the header.
- Navigation button for different screens.
- Total number of active customers.
- Total payment to be received for the month.
- Total number of customers paid/unpaid.
- Total sum received for the month and total sum yet to be received.
++ Company name and address in the header.
++ Navigation button for different screens.
++ Total number of active customers.
++ Total payment to be received for the month.
++ Total number of customers paid/unpaid.
++ Total sum received for the month and total sum yet to be received.
